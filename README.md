@@ -13,7 +13,7 @@
 
 ### 🎓 About Me
 
-- 🖥️ Final-year **BSc IT (Software Engineering)** student at **Eduvos**, graduating November 2026
+- 🖥️ Final-year **BSc IT (Software Engineering)**, graduating November 2026
 - 🏆 **Eduvos Top Achiever Award** recipient
 - 🗣️ **Class Representative**
 - 📍 Based in Johannesburg, South Africa
