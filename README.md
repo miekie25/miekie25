@@ -4,11 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6F91&center=true&vCenter=true&width=600&lines=Final-Year+BSc+IT+Student;Currently+Building+HairGo+%F0%9F%92%87;Java+%7C+SQL+%7C+Firebase;Open+to+Graduate+Opportunities+and+Internships+for+2027" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Eduvos-Top_Achiever_Award-6D2148?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/Graduating-Nov_2026-FF6F91?style=for-the-badge" />
-</p>
-
 ---
 
 ### 🎓 About Me
@@ -51,9 +46,6 @@ Software & Tools
 
 <p> <img src="https://img.shields.io/badge/Microsoft_Office-6D2148?style=for-the-badge&logo=microsoftoffice&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-6D2148?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Visual_Studio-6D2148?style=for-the-badge&logo=visualstudio&logoColor=white" /> <img src="https://img.shields.io/badge/NetBeans-6D2148?style=for-the-badge" /> <img src="https://img.shields.io/badge/Eclipse-6D2148?style=for-the-badge&logo=eclipseide&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Studio-6D2148?style=for-the-badge&logo=androidstudio&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-6D2148?style=for-the-badge&logo=figma&logoColor=white" /> <img src="https://img.shields.io/badge/VirtualBox-6D2148?style=for-the-badge&logo=virtualbox&logoColor=white" /> <img src="https://img.shields.io/badge/Linux_CLI-6D2148?style=for-the-badge&logo=linux&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-6D2148?style=for-the-badge&logo=amazonaws&logoColor=white" /> </p>
 
-Software Engineering Concepts OOP UML SDLC Agile Methodology Unit Testing
-
-Core Competencies Leadership Analytical Thinking Problem Solving Attention to Detail Time Management Teamwork
 ### 📜 Certifications
 
 - Cisco – Introduction to Cybersecurity
