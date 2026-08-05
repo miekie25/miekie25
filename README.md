@@ -59,7 +59,7 @@ Software & Tools
   <img src="https://streak-stats.demolab.com/?user=miekie25&theme=dark&hide_border=true&background=0D1117&stroke=FF6F91&ring=FF6F91&fire=FF6F91" />
 </p>
 
-### 📫 Let's Connect
+### 📫 If you would like to connect :)
 
 - 💼 LinkedIn: https://www.linkedin.com/in/mikaela-padayachie/
 - 📧 Email: mikaelapadayachie5@gmail.com
