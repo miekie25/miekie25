@@ -60,7 +60,7 @@ A full-stack food delivery platform designed for township users, with dedicated 
 
 ### 📫 Let's Connect
 
-- 💼 LinkedIn: [add your link here]
-- 📧 Email: [add your email here]
+- 💼 LinkedIn: https://www.linkedin.com/in/mikaela-padayachie/
+- 📧 Email: mikaelapadayachie5@gmail.com
 
 <p align="center">⭐️ From <a href="https://github.com/miekie25">miekie25</a></p>
