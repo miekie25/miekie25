@@ -1,7 +1,7 @@
 <h1 align="center">Hello world, I'm Mikaela :)</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2A9D8F&center=true&vCenter=true&width=600&lines=Final-Year+BSc+IT+Student+%40+Eduvos;Building+HairGo+%F0%9F%92%87;Android+%7C+Java+%7C+Firebase;Open+to+Graduate+Opportunities+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2A9D8F&center=true&vCenter=true&width=600&lines=Final-Year+BSc+IT+Student;Building+HairGo+%F0%9F%92%87;Java+%7C+SQL+%7C+Firebase;Open+to+Graduate+Opportunities+Internships+2027" alt="Typing SVG" />
 </p>
 
 <p align="center">
