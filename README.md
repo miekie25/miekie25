@@ -28,7 +28,7 @@ Mobile appointment booking & client management app for hair salons and barbersho
 
 **[Mzansi Munch](https://github.com/miekie25/mzansi-munch)**
 A full-stack food delivery platform designed for township users, with dedicated Buyer, Seller, and Delivery Partner roles.
-`PHP` `MySQL` `HTML/CSS/JS` `Android Studio`
+`PHP` `MySQL` `HTML/CSS/JS` `Visual Studio` `InfinityFree Hosting`
 
 🛠️ Skills
 
