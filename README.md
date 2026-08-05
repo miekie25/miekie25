@@ -1,7 +1,7 @@
 <h1 align="center">Hello world, I'm Mikaela :)</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6F91&center=true&vCenter=true&width=600&lines=Final-Year+BSc+IT+Student;Building+HairGo+%F0%9F%92%87;Java+%7C+SQL+%7C+Firebase;Open+to+Graduate+Opportunities+Internships+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FF6F91&center=true&vCenter=true&width=600&lines=Final-Year+BSc+IT+Student;Currently+Building+HairGo+%F0%9F%92%87;Java+%7C+SQL+%7C+Firebase;Open+to+Graduate+Opportunities+and+Internships+for+2027" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -37,20 +37,23 @@ Mobile appointment booking & client management app for hair salons and barbersho
 A full-stack food delivery platform designed for township users, with dedicated Buyer, Seller, and Delivery Partner roles.
 `PHP` `MySQL` `HTML/CSS/JS` `Android Studio`
 
-### 🛠️ Tech Stack
+🛠️ Skills
 
-<p>
-  <img src="https://img.shields.io/badge/Java-6D2148?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-6D2148?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-6D2148?style=for-the-badge&logo=firebase&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-6D2148?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-6D2148?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-6D2148?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-6D2148?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-6D2148?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-6D2148?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+Programming Languages
 
+<p> <img src="https://img.shields.io/badge/Java-6D2148?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-6D2148?style=for-the-badge&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-6D2148?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-6D2148?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-6D2148?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/PHP-6D2148?style=for-the-badge&logo=php&logoColor=white" /> </p>
+
+Databases
+
+<p> <img src="https://img.shields.io/badge/MongoDB-6D2148?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/OracleDB-6D2148?style=for-the-badge&logo=oracle&logoColor=white" /> </p>
+
+Software & Tools
+
+<p> <img src="https://img.shields.io/badge/Microsoft_Office-6D2148?style=for-the-badge&logo=microsoftoffice&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-6D2148?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Visual_Studio-6D2148?style=for-the-badge&logo=visualstudio&logoColor=white" /> <img src="https://img.shields.io/badge/NetBeans-6D2148?style=for-the-badge" /> <img src="https://img.shields.io/badge/Eclipse-6D2148?style=for-the-badge&logo=eclipseide&logoColor=white" /> <img src="https://img.shields.io/badge/Android_Studio-6D2148?style=for-the-badge&logo=androidstudio&logoColor=white" /> <img src="https://img.shields.io/badge/Figma-6D2148?style=for-the-badge&logo=figma&logoColor=white" /> <img src="https://img.shields.io/badge/VirtualBox-6D2148?style=for-the-badge&logo=virtualbox&logoColor=white" /> <img src="https://img.shields.io/badge/Linux_CLI-6D2148?style=for-the-badge&logo=linux&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-6D2148?style=for-the-badge&logo=amazonaws&logoColor=white" /> </p>
+
+Software Engineering Concepts OOP UML SDLC Agile Methodology Unit Testing
+
+Core Competencies Leadership Analytical Thinking Problem Solving Attention to Detail Time Management Teamwork
 ### 📜 Certifications
 
 - Cisco – Introduction to Cybersecurity
