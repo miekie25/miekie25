@@ -13,9 +13,9 @@
 
 ### 🎓 About Me
 
-My journey into tech started with a simple realisation: the world is moving fast, and I wanted to move with it. Rather than just using technology, I wanted to understand what happens behind the scenes. This curiosity led me to a BSc in IT, where I discovered that my love for organising things in the physical world had a digital twin: **Data Management**.
+My journey into tech started with a simple realisation: the world is moving fast, and I wanted to move with it. Rather than just using technology, I wanted to understand what happens behind the scenes. This curiosity led me to a BSc in IT, where I discovered that my love for organising things in the physical world had a digital twin: Data Management.
 
-As a final-year Software Engineering student, I've built a strong foundation in full-stack development — though I find my flow state when working with SQL and database design. There's something incredibly rewarding about taking complex, messy information and structuring it into a clean, reliable system.
+As a final-year Software Engineering student, I've built a strong foundation in full-stack development, though I find my flow state when working with SQL and database design. There's something incredibly rewarding about taking complex, messy information and structuring it into a clean, reliable system.
 
 I'm a firm believer in balance, so when I'm not at my desk, you'll find me exploring local nature, experimenting with new recipes in the kitchen, or recharging through creative self-care.
 
